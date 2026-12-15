@@ -1,0 +1,1 @@
+Scene AR_P1.unity dibuat otomatis melalui menu AR Praktikum P1 > Buat Scene AR Otomatis setelah proyek dibuka di Unity.
